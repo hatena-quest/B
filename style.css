@@ -61,3 +61,26 @@ button:hover {
 button:active {
     transform: scale(0.98);
 }
+
+.controls {
+    margin-top: 20px;
+    background: #f0f0f0;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.controls h3 {
+    margin-bottom: 5px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.controls ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.controls li {
+    margin: 3px 0;
+}
